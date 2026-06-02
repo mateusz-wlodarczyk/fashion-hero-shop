@@ -30,6 +30,15 @@ const footerSections = [
       { label: "Press", href: "#" },
     ],
   },
+  {
+    title: "FASHIONHERO+",
+    links: [
+      { label: "Co to jest FashionHero+?", href: "/smart" },
+      { label: "Darmowa dostawa", href: "/smart#plans" },
+      { label: "Darmowe zwroty", href: "/smart#plans" },
+      { label: "Wybierz plan", href: "/smart#plans" },
+    ],
+  },
 ];
 
 const socialLinks = [
